@@ -1,26 +1,19 @@
+package Sorting;
+
 public class InsertionSort {
-    public static void insertionSort(int num[]){
-        for(int i=0; i<num.length; i++){
-            int curr =num[i];
-            int prev =i-1;
-            // Findig position
-            while (prev>=0&&num[prev]>curr) {
-                num[prev+1] = num[prev];
-                prev --;
-            }
-            // Insertion
-            num[prev+1] =curr;
-        }
-    }
-    public static void printnums(int nums[]) {
-        for (int i = 0; i < nums.length; i++) {
-            System.out.print(nums[i] + " ");
-        }
-        System.out.println();
-    }
     public static void main(String[] args) {
-        int nums[] = { 5, 4, 2, 3, 1 };
-        insertionSort(nums);
-        printnums(nums);
+        int[] arr = { 1, 4, 0, 7, 4, 5, 5, 0 };
+        for (int i = 1; i < arr.length; i++) {
+            int j = i;
+            while (j > 0 && arr[j] < arr[j - 1]) {
+                int temp = arr[j];
+                arr[j] = arr[j - 1];
+                arr[j - 1] = temp;
+                j--;
+            }
+        }
+        for (int ele : arr) {
+            System.out.print(ele + " ");
+        }
     }
 }

@@ -6,6 +6,48 @@
     "configurations": [
         {
             "type": "java",
+            "name": "InsertionSort",
+            "request": "launch",
+            "mainClass": "Sorting.InsertionSort",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "CommonElement",
+            "request": "launch",
+            "mainClass": "Sorting.CommonElement",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "SelectionSort",
+            "request": "launch",
+            "mainClass": "Sorting.SelectionSort",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "MovesZeroToEnd",
+            "request": "launch",
+            "mainClass": "Sorting.MovesZeroToEnd",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSort",
+            "request": "launch",
+            "mainClass": "Sorting.BubbleSort",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "CheckArraySorted",
+            "request": "launch",
+            "mainClass": "Sorting.CheckArraySorted",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
             "name": "MostFrequentCharacter",
             "request": "launch",
             "mainClass": "Hashing.Map.MostFrequentCharacter",
