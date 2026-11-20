@@ -6,6 +6,48 @@
     "configurations": [
         {
             "type": "java",
+            "name": "FirstAndLastOccurrance",
+            "request": "launch",
+            "mainClass": "Binary_search.FirstAndLastOccurrance",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "FirstOccurence",
+            "request": "launch",
+            "mainClass": "Binary_search.FirstOccurence",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "Intro",
+            "request": "launch",
+            "mainClass": "Binary_search.Intro",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "Intro",
+            "request": "launch",
+            "mainClass": "Intro",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "swap",
+            "request": "launch",
+            "mainClass": "ArrayList.swap",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
+            "name": "c03",
+            "request": "launch",
+            "mainClass": "c03",
+            "projectName": "Java_72da403b"
+        },
+        {
+            "type": "java",
             "name": "InsertionSort",
             "request": "launch",
             "mainClass": "Sorting.InsertionSort",
