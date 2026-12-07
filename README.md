@@ -15,11 +15,12 @@ This repository contains my complete journey of learning **Data Structures & Alg
 - ✅ 2D Arrays
 - ✅ ArrayList
 - ✅ Strings
+- ✅ OOPs
 - ⏳ HashMap / HashSet
 - ⏳ Searching Algorithms
 - ⏳ Sorting Algorithms
 - ⏳ Recursion
-- ⏳ Linked List
+- ✅ Linked List
 - ⏳ Stack
 - ⏳ Queue
 - ⏳ Trees
