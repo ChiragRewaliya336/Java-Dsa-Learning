@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "fibnonacci",
+            "request": "launch",
+            "mainClass": "Recursion.fibnonacci",
+            "projectName": "Java-Dsa-Learning_dc69cd6b"
+        },
+        {
+            "type": "java",
+            "name": "print1toN",
+            "request": "launch",
+            "mainClass": "Recursion.print1toN",
+            "projectName": "Java-Dsa-Learning_dc69cd6b"
+        },
+        {
+            "type": "java",
+            "name": "factorial",
+            "request": "launch",
+            "mainClass": "Recursion.factorial",
+            "projectName": "Java-Dsa-Learning_dc69cd6b"
+        },
+        {
+            "type": "java",
             "name": "FirstAndLastOccurrance",
             "request": "launch",
             "mainClass": "Binary_search.FirstAndLastOccurrance",

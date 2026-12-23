@@ -16,7 +16,7 @@ public class MovesZeroToEnd {
             }
             if(swaps==0) break;
         }
-        for(int ele: arr){`
+        for(int ele: arr){
             System.out.print(ele +" ");
         }
     }

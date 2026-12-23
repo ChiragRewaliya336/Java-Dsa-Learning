@@ -14,6 +14,6 @@ public class CountEqualPairs {
             long freq = map.get(ch);
             pairs += freq * freq;
         }
-        return pairs;
+        return (int)pairs;
     }
 }

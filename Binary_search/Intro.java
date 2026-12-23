@@ -4,7 +4,7 @@ public class Intro {
     public  static int binary(int[] arr,int target){
         int n = arr.length;
         int i=0;
-        int j = arr.length-1;
+        int j = n-1;
         while (i<=j) {
             int mid = (i+j)/2;
             if(arr[mid]==target) return mid;

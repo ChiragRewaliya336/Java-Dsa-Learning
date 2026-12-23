@@ -13,5 +13,6 @@ public class Intro {
         System.out.println(y.length() +" "+y.capacity());
         System.out.println("Customize size");
         StringBuilder x = new StringBuilder(10);
+        System.out.println(x);
     }
 }

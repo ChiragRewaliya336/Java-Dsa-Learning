@@ -12,5 +12,6 @@ public class intToString {
         // String to int
         String y = "25255";
         int m = Integer.parseInt(y);
+        System.out.println(m);
     }
 }
